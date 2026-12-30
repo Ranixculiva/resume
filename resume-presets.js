@@ -8,7 +8,7 @@
     name: "HAO YU LIN",
     email: "john220john220au@gmail.com",
     phone: "+61 403 295 045",
-    location: "Australia · Available for local work",
+    location: "Perth, Western Australia",
     languages: "EN · ZH · ID",
     summaryTitle: "Professional Summary",
     experienceTitle: "Work Experience",
@@ -35,13 +35,13 @@
     sushi: {
       id: "job-sushi",
       title: "Kitchen Assistant",
-      dates: "Sep 2026 – Present",
+      dates: "Sep 2026 – Oct 2026",
       org: "Sushi Cuckoo, Rockingham",
       note: "",
       bullets: [
-        "Worked at the fryer station to prepare fried food items.",
-        "Assembled meals for service.",
-        "Prepared ingredients for kitchen operations."
+        "Operated the fryer station and prepared fried food in a fast-paced kitchen environment.",
+        "Coordinated meal assembly and ingredient preparation with teammates to keep service moving.",
+        "Prioritised preparation and assembly tasks to support an efficient kitchen workflow."
       ]
     },
     cook: {
@@ -51,9 +51,9 @@
       org: "Omelette (Brunch Restaurant)",
       note: "",
       bullets: [
-        "Prepared omelettes, pasta, and scrambled eggs during weekend brunch service (07:30–16:00).",
-        "Produced approximately 20–30 omelettes per shift while keeping quality and ticket speed steady.",
-        "Supported full kitchen operations: prep, dishwashing, peak-hour plating, and cleaning.",
+        "Maintained regular weekend brunch shifts (07:30–16:00) for over a year alongside full-time software engineering work.",
+        "Produced approximately 20–30 omelettes per shift, alongside pasta and scrambled eggs, while maintaining consistent quality and ticket speed.",
+        "Prioritised preparation, peak-hour plating, dishwashing and cleaning to support the team's workflow.",
         "Trained 3 team members on omelette preparation and kitchen workflow."
       ]
     },
@@ -64,10 +64,10 @@
       org: "Omelette (Brunch Restaurant)",
       note: "",
       bullets: [
-        "Worked early weekend shifts (07:30–16:00) with steady standing, prep, and cleaning through full service.",
-        "Kept pace under pressure, producing about 20–30 omelettes per shift with consistent quality.",
-        "Handled physical kitchen support: prep, dishwashing, peak plating, and end-of-shift cleaning.",
-        "Trained 3 team members on a repeatable omelette workflow."
+        "Maintained early weekend shifts (07:30–16:00) for over a year alongside full-time software engineering work.",
+        "Produced about 20–30 omelettes per shift under time pressure while maintaining consistent quality.",
+        "Prioritised preparation, plating, dishwashing and cleaning during busy service.",
+        "Trained 3 team members on a repeatable omelette preparation workflow."
       ]
     },
     ufo: {
@@ -75,12 +75,11 @@
       title: "UnFranchise Owner (UFO)",
       dates: "Feb 2025 – Present",
       org: "Market America",
-      note: "Independent UnFranchise Owner operating own retail and team-building business with Market America: product retailing, customer follow-up, recruiting, and training support (not an employee role).",
+      note: "Independent retail business with Market America (not an employee role), focused on customer follow-up and partner training support.",
       bullets: [
-        "Built relationships across Malaysia, Indonesia, Taiwan, and Singapore; identified needs and presented products or partnership opportunities.",
-        "Joined English-language meetings on foundational training, show plans, product sharing, and customer follow-up.",
-        "Closed an Indonesian-market support gap by arranging Indonesian-language training via company education resources, connecting Indonesian speakers, and co-hosting meetings (ABC meeting pattern — role B).",
-        "Recruited 1 Indonesian partner; supported other teams with Indonesian recruitment; another Indonesian partner is planning to join in October 2026."
+        "Communicated with customers and partners across Malaysia, Indonesia, Taiwan and Singapore, identifying customer needs and following up on enquiries.",
+        "Participated in English-language meetings and coordinated customer follow-up and team training.",
+        "Arranged Indonesian-language training resources and co-hosted meetings to support communication across cultures."
       ]
     },
     ufoShort: {
@@ -88,10 +87,32 @@
       title: "UnFranchise Owner (UFO)",
       dates: "Feb 2025 – Present",
       org: "Market America",
-      note: "Independent UnFranchise Owner operating own retail and team-building business with Market America: product retailing, customer follow-up, recruiting, and training support (not an employee role).",
+      note: "Independent retail business with Market America (not an employee role), focused on customer follow-up and partner training support.",
       bullets: [
         "Communicated in English with partners across Malaysia, Indonesia, Taiwan, and Singapore.",
-        "Followed up with customers and co-hosted training meetings; recruited Indonesian-speaking partners to fill a team gap."
+        "Followed up with customers and co-hosted multilingual team training meetings."
+      ]
+    },
+    delivery: {
+      id: "job-delivery",
+      title: "Delivery Partner",
+      dates: "Sep 2026 – Present",
+      org: "Uber Eats · Perth",
+      note: "Independent delivery work",
+      bullets: [
+        "Manage delivery orders, routes and time-sensitive pickups and drop-offs independently by e-bike.",
+        "Check order details and communicate with restaurants and customers to resolve delivery issues."
+      ]
+    },
+    engineerOps: {
+      id: "job-perfect",
+      title: "iOS Software Engineer",
+      dates: "Jun 2024 – Jul 2026",
+      org: "Perfect Corp. · Taiwan",
+      note: "",
+      bullets: [
+        "Resolved 98 tracked bugs over four months through careful investigation and systematic problem-solving.",
+        "Added automated UI tests to verify product quality and followed team code-review and testing workflows."
       ]
     },
     military: {
@@ -123,18 +144,16 @@
       resume: resume({
         tagline: "Working Holiday — Hospitality · Retail · Operations",
         summary:
-          "Adaptable professional with paid kitchen experience, cross-cultural sales and team-building, and degrees in Mathematics and Computer Science. Comfortable in fast-paced service environments, quick to learn new processes, and effective with multicultural teams. Seeking flexible Working Holiday roles across hospitality, retail, warehouse, farm, and customer-facing work.",
-        jobs: [jobs.sushi, jobs.cook, jobs.ufo, jobs.military],
+          "Reliable and adaptable Working Holiday worker with Australian kitchen and delivery experience. Comfortable in fast-paced environments, experienced in prioritising tasks, working with teammates and communicating with customers. Seeking hospitality, retail, warehouse or general operations roles.",
+        sectionOrder: ["summary", "experience", "skills", "education"],
+        jobs: [jobs.sushi, jobs.delivery, jobs.cook, jobs.ufo, jobs.military],
         skills: [
-          { id: "sk-first-aid-1", label: "First Aid", text: "HLTAID012 – Provide First Aid in an education and care setting" },
-          { id: "sk-first-aid-2", label: "First Aid", text: "HLTAID011 – Provide First Aid" },
-          { id: "sk-first-aid-3", label: "First Aid", text: "HLTAID010 – Provide basic emergency life support" },
-          { id: "sk-first-aid-4", label: "First Aid", text: "HLTAID009 – Provide cardiopulmonary resuscitation" },
+          { id: "sk-first-aid-1", label: "First Aid", text: "HLTAID012, HLTAID011, HLTAID010, HLTAID009 (CPR)" },
           { id: "sk-1", label: "Kitchen", text: "Omelettes, pasta, egg dishes, prep, cleaning, peak service" },
           { id: "sk-2", label: "People", text: "Cross-cultural communication & facilitation (EN / ZH / ID)" },
-          { id: "sk-3", label: "Business", text: "Retail support, customer follow-up, team recruitment & training" },
+          { id: "sk-3", label: "Business", text: "Retail support, customer follow-up, team training" },
           { id: "sk-4", label: "Tools", text: "Google Forms, Excel" },
-          { id: "sk-5", label: "Licence", text: "Manual transmission — small vehicle" },
+          { id: "sk-5", label: "Licence", text: "Valid Western Australian driver's licence" },
           { id: "sk-6", label: "Certificate", text: "Chinese Cuisine (non-vegetarian), Class C" }
         ]
       })
@@ -145,18 +164,15 @@
       resume: resume({
         tagline: "Working Holiday — Kitchen · Café · Hospitality",
         summary:
-          "Cook with paid brunch-kitchen experience, a Chinese cuisine certificate, and a track record of training teammates under peak service. Reliable with prep, cooking, cleaning, and ticket speed. Seeking Cook, Kitchen Hand, or café/hospitality roles in Australia.",
+          "Reliable cook and kitchen assistant with paid Australian kitchen and Taiwanese brunch experience. Skilled in prioritising orders, maintaining consistent food quality and working with teammates during busy service. Holds a Chinese cuisine certificate and has experience training new staff. Seeking cook, kitchen hand or café roles in Perth.",
         sectionOrder: ["summary", "experience", "skills", "education"],
         jobs: [jobs.sushi, jobs.cook, jobs.military, jobs.ufoShort],
         skills: [
-          { id: "sk-first-aid-1", label: "First Aid", text: "HLTAID012 – Provide First Aid in an education and care setting" },
-          { id: "sk-first-aid-2", label: "First Aid", text: "HLTAID011 – Provide First Aid" },
-          { id: "sk-first-aid-3", label: "First Aid", text: "HLTAID010 – Provide basic emergency life support" },
-          { id: "sk-first-aid-4", label: "First Aid", text: "HLTAID009 – Provide cardiopulmonary resuscitation" },
+          { id: "sk-first-aid-1", label: "First Aid", text: "HLTAID012, HLTAID011, HLTAID010, HLTAID009 (CPR)" },
           { id: "sk-6", label: "Certificate", text: "Chinese Cuisine (non-vegetarian), Class C" },
           { id: "sk-1", label: "Kitchen", text: "Omelettes, pasta, egg dishes, prep, dishwashing, peak plating, cleaning" },
-          { id: "sk-2", label: "Service", text: "Fast-paced brunch service, quality control, training new staff" },
-          { id: "sk-5", label: "Licence", text: "Manual transmission — small vehicle" },
+          { id: "sk-2", label: "Service", text: "Fast-paced service, task prioritisation, teamwork, quality control, staff training" },
+          { id: "sk-5", label: "Licence", text: "Valid Western Australian driver's licence" },
           { id: "sk-4", label: "Tools", text: "Google Forms, Excel" },
           { id: "sk-2b", label: "Languages", text: "Mandarin (native), English (meeting-level), Indonesian (conversational)" }
         ]
@@ -168,20 +184,37 @@
       resume: resume({
         tagline: "Working Holiday — Farm · Warehouse · Logistics",
         summary:
-          "Reliable worker with early-shift kitchen stamina, a manual driver’s licence, and logistics experience coordinating transport and cash reconciliation for 100+ people. Process-oriented, accurate with counts, and comfortable with physical outdoor or warehouse work. Seeking farm, packing, warehouse, or general labour roles in Australia.",
+          "Reliable Working Holiday worker with Australian kitchen and delivery experience, a valid Western Australian driver's licence and experience coordinating transport and cash reconciliation for 100+ people. Comfortable with early starts, standing shifts, accurate record-keeping and working under time pressure. Seeking entry-level farm, packing, warehouse or general labour roles.",
         sectionOrder: ["summary", "experience", "skills", "education"],
-        jobs: [jobs.sushi, jobs.military, jobs.cookPhysical, jobs.ufoShort],
+        jobs: [jobs.sushi, jobs.delivery, jobs.cookPhysical, jobs.military],
         skills: [
-          { id: "sk-first-aid-1", label: "First Aid", text: "HLTAID012 – Provide First Aid in an education and care setting" },
-          { id: "sk-first-aid-2", label: "First Aid", text: "HLTAID011 – Provide First Aid" },
-          { id: "sk-first-aid-3", label: "First Aid", text: "HLTAID010 – Provide basic emergency life support" },
-          { id: "sk-first-aid-4", label: "First Aid", text: "HLTAID009 – Provide cardiopulmonary resuscitation" },
-          { id: "sk-5", label: "Licence", text: "Manual transmission — small vehicle" },
+          { id: "sk-first-aid-1", label: "First Aid", text: "HLTAID012, HLTAID011, HLTAID010, HLTAID009 (CPR)" },
+          { id: "sk-5", label: "Licence", text: "Valid Western Australian driver's licence" },
           { id: "sk-ops", label: "Operations", text: "Registration lists, fare tracking, cash collection, reconciliation for 100+ people" },
           { id: "sk-4", label: "Tools", text: "Google Forms, Excel — process improvement without on-site computers" },
           { id: "sk-phys", label: "Physical", text: "Early starts, standing service shifts, prep and cleaning through full days" },
           { id: "sk-2", label: "People", text: "Clear communication in English / Mandarin / Indonesian" },
           { id: "sk-6", label: "Certificate", text: "Chinese Cuisine (non-vegetarian), Class C" }
+        ]
+      })
+    },
+    {
+      id: "laboratory",
+      label: "Laboratory / Manufacturing",
+      resume: resume({
+        tagline: "Working Holiday — Sample Preparation · Laboratory Support · Production",
+        summary:
+          "Reliable, detail-oriented Working Holiday worker with Australian kitchen and delivery experience. Skilled in working under time pressure, following structured workflows, checking details and collaborating with teammates. Experienced in quality testing and systematic problem-solving from previous employment. Seeking entry-level sample preparation, laboratory assistant or production roles and keen to learn site-specific safety and operating procedures.",
+        sectionOrder: ["summary", "experience", "skills", "education"],
+        jobs: [jobs.sushi, jobs.delivery, jobs.cookPhysical, jobs.engineerOps, jobs.military],
+        skills: [
+          { id: "sk-ops", label: "Operations", text: "Task prioritisation, repeatable workflows, accurate record-keeping" },
+          { id: "sk-quality", label: "Quality", text: "Attention to detail, checking results, structured problem-solving" },
+          { id: "sk-team", label: "Teamwork", text: "Fast-paced service, clear communication, training teammates" },
+          { id: "sk-phys", label: "Physical", text: "Early starts, standing shifts, preparation and cleaning" },
+          { id: "sk-4", label: "Tools", text: "Excel, Google Forms, digital record-keeping" },
+          { id: "sk-5", label: "Licence", text: "Valid Western Australian driver's licence" },
+          { id: "sk-first-aid-1", label: "First Aid", text: "HLTAID012, HLTAID011, HLTAID010, HLTAID009 (CPR)" }
         ]
       })
     },
