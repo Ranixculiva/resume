@@ -149,6 +149,8 @@
         jobs: [jobs.sushi, jobs.delivery, jobs.cook, jobs.ufo, jobs.military],
         skills: [
           { id: "sk-first-aid-1", label: "First Aid", text: "HLTAID012, HLTAID011, HLTAID010, HLTAID009 (CPR)" },
+          { id: "sk-rsa", label: "RSA", text: "SITHFAB021 – Provide responsible service of alcohol" },
+          { id: "sk-rsg", label: "RSG", text: "SITHGAM022 – Provide responsible gambling services" },
           { id: "sk-1", label: "Kitchen", text: "Omelettes, pasta, egg dishes, prep, cleaning, peak service" },
           { id: "sk-2", label: "People", text: "Cross-cultural communication & facilitation (EN / ZH / ID)" },
           { id: "sk-3", label: "Business", text: "Retail support, customer follow-up, team training" },
@@ -169,6 +171,8 @@
         jobs: [jobs.sushi, jobs.cook, jobs.military, jobs.ufoShort],
         skills: [
           { id: "sk-first-aid-1", label: "First Aid", text: "HLTAID012, HLTAID011, HLTAID010, HLTAID009 (CPR)" },
+          { id: "sk-rsa", label: "RSA", text: "SITHFAB021 – Provide responsible service of alcohol" },
+          { id: "sk-rsg", label: "RSG", text: "SITHGAM022 – Provide responsible gambling services" },
           { id: "sk-6", label: "Certificate", text: "Chinese Cuisine (non-vegetarian), Class C" },
           { id: "sk-1", label: "Kitchen", text: "Omelettes, pasta, egg dishes, prep, dishwashing, peak plating, cleaning" },
           { id: "sk-2", label: "Service", text: "Fast-paced service, task prioritisation, teamwork, quality control, staff training" },
